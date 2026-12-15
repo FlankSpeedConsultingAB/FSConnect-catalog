@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-15.2",
+  "version": "2026-12-15.3",
   "products": [
     {
       "appId": "4a6eacd3-6a3e-4a7e-9583-f957da9b8834",
@@ -181,6 +181,19 @@
       "latestVersion": "1.0.0.41",
       "parentAppId": "",
       "webUrl": "",
+      "marketplaceUrl": "",
+      "hidden": false
+    },
+    {
+      "appId": "299956d8-ae89-4483-910a-bb5e050d8fbf",
+      "name": "FS Routines",
+      "description": "Recurring month-end, VAT and depreciation routines across all companies: background steps, review gates, posting, and Swedish VAT returns submitted to Skatteverket. Requires Settled.",
+      "category": "Tools",
+      "sortOrder": 30,
+      "icon": "RO",
+      "latestVersion": "1.7.0.0",
+      "parentAppId": "",
+      "webUrl": "https://flankspeed.se/produkter/settled/",
       "marketplaceUrl": "",
       "hidden": false
     }
