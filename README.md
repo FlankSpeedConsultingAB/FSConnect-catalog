@@ -29,6 +29,7 @@ Setup** in Business Central.
       "sortOrder": 10,
       "icon": "S",
       "latestVersion": "1.5.0.321",
+      "parentAppId": "",
       "webUrl": "https://flankspeed.se/produkter/settled/",
       "marketplaceUrl": "",
       "hidden": false
@@ -43,9 +44,15 @@ Setup** in Business Central.
 - `latestVersion`: the newest released version (major.minor.build.revision). Installations where an older version is
   installed show "Update available". Update it when you release; leave it empty if unknown. It is always taken from
   this file, also for rows marked Keep Local Changes.
+- `parentAppId`: empty for a main product. Set it to a main product's `appId` to list the app as an add-on inside that
+  product's card (Settled Reports, AAC, BI, E-Documents and Portal are add-ons of Settled). One level only: the parent
+  must be a main product in this file.
 - `webUrl` / `marketplaceUrl`: http(s) links, or empty to hide the Read more / Get it button.
-- `hidden: true` takes a product off the hub. Removing a product from the file does **not** remove it from
-  installations that already have it, so hide it instead.
+- `hidden: true` takes a product off the hub but keeps it in the product list.
+- **The file is the catalog:** a product you remove from the file is deleted from installations on their next update
+  (unless someone marked it Keep Local Changes there). An empty `products` list is rejected, so a broken edit can't
+  wipe the catalog. Installations on FlankSpeed Connect builds before add-on support ignore `parentAppId` and keep
+  removed products.
 - Change `version` (a date) whenever you edit the file; it shows on the setup page.
 
 Rows that someone changed by hand in Business Central (marked **Keep Local Changes**) are not overwritten.

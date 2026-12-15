@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-15",
+  "version": "2026-12-15.2",
   "products": [
     {
       "appId": "4a6eacd3-6a3e-4a7e-9583-f957da9b8834",
@@ -10,6 +10,7 @@
       "sortOrder": 10,
       "icon": "S",
       "latestVersion": "1.5.0.321",
+      "parentAppId": "",
       "webUrl": "https://flankspeed.se/produkter/settled/",
       "marketplaceUrl": "",
       "hidden": false
@@ -19,9 +20,10 @@
       "name": "Settled Reports",
       "description": "Report layouts and posted invoice exports for Settled.",
       "category": "Settlement",
-      "sortOrder": 20,
+      "sortOrder": 10,
       "icon": "SR",
       "latestVersion": "1.5.0.109",
+      "parentAppId": "4a6eacd3-6a3e-4a7e-9583-f957da9b8834",
       "webUrl": "https://flankspeed.se/produkter/settled/",
       "marketplaceUrl": "",
       "hidden": false
@@ -31,9 +33,10 @@
       "name": "Settled Automatic Account Codes",
       "description": "Standalone Automatic Account Codes for Settled with enhanced dimension handling.",
       "category": "Settlement",
-      "sortOrder": 30,
+      "sortOrder": 20,
       "icon": "AA",
       "latestVersion": "1.5.0.45",
+      "parentAppId": "4a6eacd3-6a3e-4a7e-9583-f957da9b8834",
       "webUrl": "",
       "marketplaceUrl": "",
       "hidden": false
@@ -43,9 +46,23 @@
       "name": "Settled BI",
       "description": "API pages that expose Settled and ledger data for business intelligence reporting.",
       "category": "Settlement",
-      "sortOrder": 40,
+      "sortOrder": 30,
       "icon": "BI",
       "latestVersion": "1.6.43.0",
+      "parentAppId": "4a6eacd3-6a3e-4a7e-9583-f957da9b8834",
+      "webUrl": "",
+      "marketplaceUrl": "",
+      "hidden": false
+    },
+    {
+      "appId": "874ca561-47af-4340-a417-1523405dc087",
+      "name": "Settled E-Documents",
+      "description": "E-document support for invoices created by Settled.",
+      "category": "Settlement",
+      "sortOrder": 40,
+      "icon": "ED",
+      "latestVersion": "1.5.0.48",
+      "parentAppId": "4a6eacd3-6a3e-4a7e-9583-f957da9b8834",
       "webUrl": "",
       "marketplaceUrl": "",
       "hidden": false
@@ -53,11 +70,12 @@
     {
       "appId": "16914f57-6e54-4dff-9f29-fa2d683254f7",
       "name": "Settled Portal",
-      "description": "Pushes vendor portal credentials (never passwords) from Settled to the Settled Portal as they change.",
+      "description": "Web portal where your vendors log in on their own subdomain (yourcompany.settled.nu) to see their settlement orders and expenses, purchase invoices, documents and resources, with your logo and colours.",
       "category": "Settlement",
       "sortOrder": 50,
       "icon": "SP",
       "latestVersion": "1.6.0.0",
+      "parentAppId": "4a6eacd3-6a3e-4a7e-9583-f957da9b8834",
       "webUrl": "",
       "marketplaceUrl": "",
       "hidden": false
@@ -70,31 +88,8 @@
       "sortOrder": 10,
       "icon": "EI",
       "latestVersion": "1.0.0.3",
+      "parentAppId": "",
       "webUrl": "https://flankspeed.se/produkter/edocinexchange/",
-      "marketplaceUrl": "",
-      "hidden": false
-    },
-    {
-      "appId": "874ca561-47af-4340-a417-1523405dc087",
-      "name": "Settled E-Documents",
-      "description": "E-document support for invoices created by Settled.",
-      "category": "Documents",
-      "sortOrder": 20,
-      "icon": "ED",
-      "latestVersion": "1.5.0.48",
-      "webUrl": "",
-      "marketplaceUrl": "",
-      "hidden": false
-    },
-    {
-      "appId": "61277d4c-f1d1-4608-9e41-13c14427782c",
-      "name": "Settled Document Output",
-      "description": "Continia Document Output extensions for Settled.",
-      "category": "Documents",
-      "sortOrder": 30,
-      "icon": "DO",
-      "latestVersion": "1.5.0.25",
-      "webUrl": "",
       "marketplaceUrl": "",
       "hidden": false
     },
@@ -106,6 +101,7 @@
       "sortOrder": 10,
       "icon": "MG",
       "latestVersion": "1.4.12.0",
+      "parentAppId": "",
       "webUrl": "https://flankspeed.se/produkter/mediusgo/",
       "marketplaceUrl": "",
       "hidden": false
@@ -118,19 +114,8 @@
       "sortOrder": 20,
       "icon": "TI",
       "latestVersion": "1.0.9.0",
+      "parentAppId": "",
       "webUrl": "https://flankspeed.se/produkter/timely-connector/",
-      "marketplaceUrl": "",
-      "hidden": false
-    },
-    {
-      "appId": "3e6eacd3-6a3e-4a2e-9583-f767da9b4556",
-      "name": "Settled TracsFlow",
-      "description": "TracsFlow connector for Settled.",
-      "category": "Integrations",
-      "sortOrder": 30,
-      "icon": "TF",
-      "latestVersion": "1.0.0.0",
-      "webUrl": "",
       "marketplaceUrl": "",
       "hidden": false
     },
@@ -139,9 +124,10 @@
       "name": "InsiktAPI",
       "description": "API pages for G/L accounts, dimensions, customers, vendors and fixed assets.",
       "category": "Integrations",
-      "sortOrder": 40,
+      "sortOrder": 30,
       "icon": "IA",
       "latestVersion": "1.0.0.8",
+      "parentAppId": "",
       "webUrl": "",
       "marketplaceUrl": "",
       "hidden": false
@@ -154,6 +140,7 @@
       "sortOrder": 10,
       "icon": "SB",
       "latestVersion": "1.4.5.0",
+      "parentAppId": "",
       "webUrl": "",
       "marketplaceUrl": "",
       "hidden": false
@@ -166,6 +153,7 @@
       "sortOrder": 20,
       "icon": "FB",
       "latestVersion": "0.1.0.0",
+      "parentAppId": "",
       "webUrl": "",
       "marketplaceUrl": "",
       "hidden": false
@@ -178,6 +166,7 @@
       "sortOrder": 10,
       "icon": "SL",
       "latestVersion": "1.0.0.0",
+      "parentAppId": "",
       "webUrl": "",
       "marketplaceUrl": "",
       "hidden": false
@@ -190,6 +179,7 @@
       "sortOrder": 20,
       "icon": "FM",
       "latestVersion": "1.0.0.41",
+      "parentAppId": "",
       "webUrl": "",
       "marketplaceUrl": "",
       "hidden": false

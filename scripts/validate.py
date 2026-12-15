@@ -34,7 +34,10 @@ def main(path):
     products = catalog.get("products")
     if not isinstance(products, list):
         fail("products must be an array")
+    if not products:
+        fail("products is empty: installations would delete their whole catalog")
     seen = set()
+    parents = {}
     for position, product in enumerate(products, 1):
         if not isinstance(product, dict):
             fail(f"product {position} is not an object")
@@ -60,9 +63,18 @@ def main(path):
         latest = str(product.get("latestVersion") or "")
         if latest and not VERSION.match(latest):
             fail(f"{name}: latestVersion '{latest}' is not a version like 1.5.0.321")
+        parent = str(product.get("parentAppId") or "")
+        if parent:
+            try:
+                parents[app_id] = (name, uuid.UUID(parent))
+            except ValueError:
+                fail(f"{name}: parentAppId '{parent}' is not a valid app ID")
         category = str(product.get("category", "")).lower()
         if category not in CATEGORIES:
             print(f"WARNING: {name}: unknown category '{product.get('category')}' is shown under Tools")
+    for app_id, (name, parent) in parents.items():
+        if parent == app_id or parent not in seen or parent in parents:
+            fail(f"{name}: parentAppId {parent} is not a main product in this file")
     print(f"OK: {len(products)} products, version {catalog.get('version', '')}")
 
 
