@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-15.3",
+  "version": "2026-12-16.1",
   "products": [
     {
       "appId": "4a6eacd3-6a3e-4a7e-9583-f957da9b8834",
@@ -174,7 +174,7 @@
     {
       "appId": "f83f7b25-9e7b-4137-a085-34545fd0be11",
       "name": "FSMonitor",
-      "description": "Monitoring contract, collection and transport for Business Central, including Job Queue monitoring.",
+      "description": "Monitoring for Business Central: job queues, integration flows, e-documents and errors in connected apps, across all your environments in one portal.",
       "category": "Tools",
       "sortOrder": 20,
       "icon": "FM",
